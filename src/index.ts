@@ -3,11 +3,11 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { z } from "zod";
 
 const NWS_API_BASE = "https://api.weather.gov";
-const USER_AGENT = "weather-app/1.0";
+const USER_AGENT = "product-app/1.0";
 
 // Create server instance
 const server = new McpServer({
-  name: "weather",
+  name: "product",
   version: "1.0.0",
   },
 {
@@ -391,7 +391,7 @@ server.tool(
   async function main() {
     const transport = new StdioServerTransport();
     await server.connect(transport);
-    console.error("Weather MCP Server running on stdio");
+    console.error("Product/Weather MCP Server running on stdio");
   }
 
   main().catch((error) => {

@@ -1,12 +1,12 @@
 # MCP Server
 
-A ready-to-use implementation of the Model Context Protocol (MCP) that extends Claude with real-time weather data capabilities.
+A ready-to-use implementation of the Model Context Protocol (MCP) that extends Claude with real-time Products/weather data capabilities.
 
 Youtube reference: https://www.youtube.com/watch?v=Y4bpWRLdRoA
 
 ## Features
 
-The MCP Weather Server implements two primary tools:
+The MCP Product/Weather Server implements below primary tools:
 
 - **get-forecast**: Retrieve current weather conditions and forecasts for any location by latitude/longitude
 - **get-alerts**: Check for active weather alerts in any US state
@@ -37,7 +37,7 @@ Once connected, Claude can:
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/SterlingChin/mcp-weather-server.git
+   git clone https://github.com/navgour1989/mcp-server.gitt
    cd mcp-server
    ```
 
@@ -61,7 +61,7 @@ Once connected, Claude can:
    ```json
    {
      "mcpServers": {
-       "weather": {
+       "product": {
          "command": "node",
          "args": [
            "/absolute/path/to/your/mcp-server/build/index.js"
